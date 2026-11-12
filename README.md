@@ -15,11 +15,11 @@ I design and build AI systems that move beyond prototypes — focusing on reliab
 
 | Project | What you'll find |
 | --- | --- |
-| [Agentic Reliability Patterns](https://github.com/kbsai777/agentic-reliability-patterns) | Executable agent handoffs, approvals, tool allowlists, and idempotency examples |
-| [Agent Skills Engineering Kit](https://github.com/kbsai777/agent-skills-engineering-kit) | Installable skills for architecture reviews, MCP design, RAG evaluation, and security |
-| [MCP Practical Toolkit](https://github.com/kbsai777/mcp-practical-toolkit) | Python MCP v2 server with tools, resources, prompts, and tested business logic |
-| [agent-eval-lite](https://github.com/kbsai777/agent-eval-lite) | Deterministic evals for AI agents — no LLM in the test loop, no API key, one command to run |
-| [agno-agents-demo](https://github.com/kbsai777/agno-agents-demo) | Agno framework, level by level: tool-using agents, knowledge bases, reasoning, teams, and workflows |
+| [Agentic Reliability Patterns](https://github.com/balasaikunapareddi/agentic-reliability-patterns) | Executable agent handoffs, approvals, tool allowlists, and idempotency examples |
+| [Agent Skills Engineering Kit](https://github.com/balasaikunapareddi/agent-skills-engineering-kit) | Installable skills for architecture reviews, MCP design, RAG evaluation, and security |
+| [MCP Practical Toolkit](https://github.com/balasaikunapareddi/mcp-practical-toolkit) | Python MCP v2 server with tools, resources, prompts, and tested business logic |
+| [agent-eval-lite](https://github.com/balasaikunapareddi/agent-eval-lite) | Deterministic evals for AI agents — no LLM in the test loop, no API key, one command to run |
+| [agno-agents-demo](https://github.com/balasaikunapareddi/agno-agents-demo) | Agno framework, level by level: tool-using agents, knowledge bases, reasoning, teams, and workflows |
 
 ### How I approach AI engineering
 
