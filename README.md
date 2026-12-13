@@ -1,32 +1,52 @@
-# Hi, I'm Bala 👋
+# Bala | AI Engineering Beyond the Happy Path
 
-**Lead AI/ML Engineer · Agentic AI · Python · MCP · RAG · Cloud-Native Systems**
+**I find what breaks AI systems in production — and show how to fix it.**
 
-I design and build AI systems that move beyond prototypes — focusing on reliable tool execution, clear agent boundaries, retrieval quality, and maintainable engineering practices. My background is backend engineering: Java, Spring Boot, Kafka, and Camunda workflow systems.
+Not another collection of AI demos. Real failure scenarios, engineering solutions, and evidence.
 
-### What I work on
+I'm a Lead AI/ML Engineer working on enterprise AI systems, mostly in healthcare, where a wrong action is not a bad answer — it's a double-booked patient, a denied claim, money moved from a frozen account.
 
-- **Agentic systems:** orchestration, structured handoffs, tool-use contracts, memory, and evaluation
-- **MCP & interoperability:** typed tool interfaces, secure execution boundaries, and reusable integration patterns
-- **AI engineering:** RAG, hybrid retrieval, reranking, testing, observability, and performance
-- **Platforms:** Python, Java, Spring Boot, Kafka, Camunda, AWS, containerized services, and distributed systems
+Every project here starts from a real production edge case. I reproduce the failure, measure how often it happens, then build the deterministic fix and measure again. Positive scenario, negative scenario, fix, numbers.
 
-### Open-source projects
+If you build agents that act in real systems, this is the part demos don't show you.
 
-| Project | What you'll find |
-| --- | --- |
-| [Agentic Reliability Patterns](https://github.com/balasaikunapareddi/agentic-reliability-patterns) | Executable agent handoffs, approvals, tool allowlists, and idempotency examples |
-| [Agent Skills Engineering Kit](https://github.com/balasaikunapareddi/agent-skills-engineering-kit) | Installable skills for architecture reviews, MCP design, RAG evaluation, and security |
-| [MCP Practical Toolkit](https://github.com/balasaikunapareddi/mcp-practical-toolkit) | Python MCP v2 server with tools, resources, prompts, and tested business logic |
-| [agent-eval-lite](https://github.com/balasaikunapareddi/agent-eval-lite) | Deterministic evals for AI agents — no LLM in the test loop, no API key, one command to run |
-| [agno-agents-demo](https://github.com/balasaikunapareddi/agno-agents-demo) | Agno framework, level by level: tool-using agents, knowledge bases, reasoning, teams, and workflows |
+---
 
-### How I approach AI engineering
+## Start here — Reliable AI Agents Cookbook
 
-> Models can interpret intent. Application code must enforce permissions, transactions, and guarantees.
+**What breaks. Why it breaks. How to fix it.**
 
-I like building small reference implementations that explain not just *how* something works, but *why* a particular boundary or failure mode matters.
+A practical collection of production-relevant edge cases and engineering patterns for building more dependable AI systems.
 
-**Explore the repositories above**, open an issue with a useful example you'd like to see, or connect here on GitHub.
+Explore the failures before they become your own.
 
-<sub>All public examples are independent, use synthetic data, and are not representations of any employer's internal systems.</sub>
+**[Explore the Cookbook →](https://github.com/balasaikunapareddi/ai-agent-cookbook)**
+
+---
+
+## Where AI breaks — and how to fix it
+
+| Edge case | What breaks | Solution & evidence |
+| :--- | :--- | :--- |
+| **The transcript looks perfect. The call doesn't.** | Text-only evaluation misses problems in the actual conversation. | [voice-agent-eval-lab](https://github.com/balasaikunapareddi/voice-agent-eval-lab) — Evaluate beyond the transcript. **Transcript: 0/5** |
+| **An agent inherits someone else's permissions.** | An unsafe instruction can become an authorized action. | [agent-identity-lab](https://github.com/balasaikunapareddi/agent-identity-lab) — Separate agent identity and scoped permissions. **36/36 vs 0/36** |
+| **An agent keeps spending while it works.** | Budget checks come too late. | [agent-budget-controller](https://github.com/balasaikunapareddi/agent-budget-controller) — Enforce spending boundaries during execution. **$6 vs $4.90** |
+| **An agent calls a tool it shouldn't.** | Model instructions alone cannot enforce access boundaries. | [agent-tool-firewall](https://github.com/balasaikunapareddi/agent-tool-firewall) — Enforce tool-level policies. **QA Weekly** |
+| **A healthcare request looks valid but violates business rules.** | Flexible reasoning is insufficient for strict operational decisions. | [prior-auth-api](https://github.com/balasaikunapareddi/prior-auth-api) — Deterministic workflow validation. |
+| **The protocol changes. The integration assumptions don't.** | Existing agent-tool interactions may behave differently. | [mcp-2-vs-1](https://github.com/balasaikunapareddi/mcp-2-vs-1) — Compare protocol behavior through implementation. |
+| **The forecast knows the past but misses what's coming.** | Historical data alone misses important external events. | [context-aware-forecasting](https://github.com/balasaikunapareddi/context-aware-forecasting) — Context-aware forecasting. |
+
+---
+
+## Beyond the code
+
+I write about AI capabilities, overlooked failure modes, and practical engineering solutions.
+
+[Read on Medium →](https://medium.com/@balasaikunapareddi) · [Connect on LinkedIn →](https://www.linkedin.com/in/bala-sai/)
+
+---
+
+> **Don't just test whether AI can do the job.
+> Test what happens when things go wrong.**
+
+If these patterns help you build more dependable systems, [star the cookbook](https://github.com/balasaikunapareddi/ai-agent-cookbook) or [follow my work](https://github.com/balasaikunapareddi).
